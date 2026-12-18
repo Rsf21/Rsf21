@@ -10,7 +10,7 @@ An Information Systems student with a strong interest in backend development and
 
 - Bachelor's Degree in Information Systems (In Progress)
 - Interested in Backend Development.
-- Currently learning TypeScript and NestJS.
+- Currently learning Docker and NestJS.
 - Exploring API development, database management, and backend architecture.
 - Building projects to improve my programming and problem-solving skills.
 
