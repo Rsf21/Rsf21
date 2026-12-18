@@ -8,7 +8,7 @@ An Information Systems student with a strong interest in backend development and
 
 ## About Me
 
-- Information Systems Student at Universitas Terbuka.
+- Bachelor's Degree in Information Systems (In Progress)
 - Interested in Backend Development.
 - Currently learning TypeScript and NestJS.
 - Exploring API development, database management, and backend architecture.
@@ -52,5 +52,5 @@ A mobile-first Point of Sale application designed for cashier operations and baz
 
 ---
 
-*Continuously learning and building through code.*
+Continuously learning and building through code.
 
